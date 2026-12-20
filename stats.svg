@@ -42,8 +42,8 @@
 <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5b544"/><stop offset="1" stop-color="#ff7a6b"/></linearGradient><text x="48" y="58" class="muted mono" font-size="13">// github.stats(2026) — refreshed daily</text><text x="1152" y="58" text-anchor="end" class="muted mono" font-size="13">@KanungoShubham · 0 followers</text><g class="fade" style="animation-delay:0.00s">
 <rect class="panel" x="24" y="78" width="182" height="150" rx="16"/>
 <text x="44" y="106" class="muted mono" font-size="11">COMMITS · LAST 12 MO</text>
-<text x="44" y="170" class="amber" font-family="'SKSans', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700">78</text>
-<text x="44" y="204" class="muted" font-size="12">89 total contributions</text></g><g class="fade" style="animation-delay:0.15s">
+<text x="44" y="170" class="amber" font-family="'SKSans', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700">79</text>
+<text x="44" y="204" class="muted" font-size="12">90 total contributions</text></g><g class="fade" style="animation-delay:0.15s">
 <rect class="panel" x="218" y="78" width="182" height="150" rx="16"/>
 <text x="238" y="106" class="muted mono" font-size="11">PUBLIC REPOS</text>
 <text x="238" y="170" class="teal" font-family="'SKSans', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700">14</text>
@@ -54,7 +54,7 @@
 <text x="432" y="204" class="muted" font-size="12">0 issues opened</text></g><g class="fade" style="animation-delay:0.45s">
 <rect class="panel" x="606" y="78" width="182" height="150" rx="16"/>
 <text x="626" y="106" class="muted mono" font-size="11">CURRENT STREAK</text>
-<text x="626" y="170" class="coral" font-family="'SKSans', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700">0d</text>
+<text x="626" y="170" class="coral" font-family="'SKSans', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700">1d</text>
 <text x="626" y="204" class="muted" font-size="12">best streak 3 days</text></g><rect class="panel" x="24" y="240" width="764" height="160" rx="16"/><text x="44" y="266" class="muted mono" font-size="11">WEEKLY ACTIVITY · LAST 26 WEEKS</text><g class="rise" style="animation-delay:0.00s" opacity="0.35">
 <path d="M52.0 384 V378.0 L60.0 372.0 H78.0 V378 L70.0 384 Z" fill="#a99bff" fill-opacity=".35"/>
 <rect x="52.0" y="378.0" width="18" height="6.0" fill="url(#barg)"/>
@@ -73,16 +73,16 @@
 <path d="M162.0 378.0 L170.0 372.0 H188.0 L180.0 378.0 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.15s" opacity="0.62">
 <path d="M189.5 384 V339.6666666666667 L197.5 333.6666666666667 H215.5 V378 L207.5 384 Z" fill="#a99bff" fill-opacity=".35"/>
 <rect x="189.5" y="339.6666666666667" width="18" height="44.333333333333336" fill="url(#barg)"/>
-<path d="M189.5 339.6666666666667 L197.5 333.6666666666667 H215.5 L207.5 339.6666666666667 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.18s" opacity="0.40">
-<path d="M217.0 384 V370.3333333333333 L225.0 364.3333333333333 H243.0 V378 L235.0 384 Z" fill="#a99bff" fill-opacity=".35"/>
-<rect x="217.0" y="370.3333333333333" width="18" height="13.666666666666668" fill="url(#barg)"/>
-<path d="M217.0 370.3333333333333 L225.0 364.3333333333333 H243.0 L235.0 370.3333333333333 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.21s" opacity="0.65">
+<path d="M189.5 339.6666666666667 L197.5 333.6666666666667 H215.5 L207.5 339.6666666666667 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.18s" opacity="0.43">
+<path d="M217.0 384 V366.5 L225.0 360.5 H243.0 V378 L235.0 384 Z" fill="#a99bff" fill-opacity=".35"/>
+<rect x="217.0" y="366.5" width="18" height="17.5" fill="url(#barg)"/>
+<path d="M217.0 366.5 L225.0 360.5 H243.0 L235.0 366.5 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.21s" opacity="0.65">
 <path d="M244.5 384 V335.8333333333333 L252.5 329.8333333333333 H270.5 V378 L262.5 384 Z" fill="#a99bff" fill-opacity=".35"/>
 <rect x="244.5" y="335.8333333333333" width="18" height="48.166666666666664" fill="url(#barg)"/>
-<path d="M244.5 335.8333333333333 L252.5 329.8333333333333 H270.5 L262.5 335.8333333333333 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.24s" opacity="0.38">
-<path d="M272.0 384 V374.1666666666667 L280.0 368.1666666666667 H298.0 V378 L290.0 384 Z" fill="#a99bff" fill-opacity=".35"/>
-<rect x="272.0" y="374.1666666666667" width="18" height="9.833333333333334" fill="url(#barg)"/>
-<path d="M272.0 374.1666666666667 L280.0 368.1666666666667 H298.0 L290.0 374.1666666666667 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.27s" opacity="0.35">
+<path d="M244.5 335.8333333333333 L252.5 329.8333333333333 H270.5 L262.5 335.8333333333333 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.24s" opacity="0.35">
+<path d="M272.0 384 V378.0 L280.0 372.0 H298.0 V378 L290.0 384 Z" fill="#a99bff" fill-opacity=".35"/>
+<rect x="272.0" y="378.0" width="18" height="6.0" fill="url(#barg)"/>
+<path d="M272.0 378.0 L280.0 372.0 H298.0 L290.0 378.0 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.27s" opacity="0.35">
 <path d="M299.5 384 V378.0 L307.5 372.0 H325.5 V378 L317.5 384 Z" fill="#a99bff" fill-opacity=".35"/>
 <rect x="299.5" y="378.0" width="18" height="6.0" fill="url(#barg)"/>
 <path d="M299.5 378.0 L307.5 372.0 H325.5 L317.5 378.0 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.30s" opacity="0.35">
@@ -130,10 +130,10 @@
 <path d="M684.5 378.0 L692.5 372.0 H710.5 L702.5 378.0 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.72s" opacity="0.35">
 <path d="M712.0 384 V378.0 L720.0 372.0 H738.0 V378 L730.0 384 Z" fill="#a99bff" fill-opacity=".35"/>
 <rect x="712.0" y="378.0" width="18" height="6.0" fill="url(#barg)"/>
-<path d="M712.0 378.0 L720.0 372.0 H738.0 L730.0 378.0 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.75s" opacity="0.35">
-<path d="M739.5 384 V378.0 L747.5 372.0 H765.5 V378 L757.5 384 Z" fill="#a99bff" fill-opacity=".35"/>
-<rect x="739.5" y="378.0" width="18" height="6.0" fill="url(#barg)"/>
-<path d="M739.5 378.0 L747.5 372.0 H765.5 L757.5 378.0 Z" fill="#ffe0a3"/></g><rect class="panel" x="800" y="78" width="376" height="322" rx="16"/><text x="824" y="106" class="muted mono" font-size="11">TOP LANGUAGES · BY CODE SIZE</text><rect class="grow" x="824.0" y="124" width="165.1" height="12" fill="#e34c26"/><rect class="grow" x="991.1" y="124" width="52.7" height="12" fill="#4F5D95"/><rect class="grow" x="1045.8" y="124" width="44.3" height="12" fill="#663399"/><rect class="grow" x="1092.2" y="124" width="30.5" height="12" fill="#3178c6"/><rect class="grow" x="1124.6" y="124" width="21.3" height="12" fill="#f1e05a"/><rect class="grow" x="1147.9" y="124" width="2.1" height="12" fill="#c6538c"/><g class="fade" style="animation-delay:0.40s"><circle cx="832" cy="167" r="6" fill="#e34c26"/>
+<path d="M712.0 378.0 L720.0 372.0 H738.0 L730.0 378.0 Z" fill="#ffe0a3"/></g><g class="rise" style="animation-delay:0.75s" opacity="0.38">
+<path d="M739.5 384 V374.1666666666667 L747.5 368.1666666666667 H765.5 V378 L757.5 384 Z" fill="#a99bff" fill-opacity=".35"/>
+<rect x="739.5" y="374.1666666666667" width="18" height="9.833333333333334" fill="url(#barg)"/>
+<path d="M739.5 374.1666666666667 L747.5 368.1666666666667 H765.5 L757.5 374.1666666666667 Z" fill="#ffe0a3"/></g><rect class="panel" x="800" y="78" width="376" height="322" rx="16"/><text x="824" y="106" class="muted mono" font-size="11">TOP LANGUAGES · BY CODE SIZE</text><rect class="grow" x="824.0" y="124" width="165.1" height="12" fill="#e34c26"/><rect class="grow" x="991.1" y="124" width="52.7" height="12" fill="#4F5D95"/><rect class="grow" x="1045.8" y="124" width="44.3" height="12" fill="#663399"/><rect class="grow" x="1092.2" y="124" width="30.5" height="12" fill="#3178c6"/><rect class="grow" x="1124.6" y="124" width="21.3" height="12" fill="#f1e05a"/><rect class="grow" x="1147.9" y="124" width="2.1" height="12" fill="#c6538c"/><g class="fade" style="animation-delay:0.40s"><circle cx="832" cy="167" r="6" fill="#e34c26"/>
 <text x="848" y="172" class="ink" font-size="15" font-weight="700">HTML</text>
 <text x="1152" y="172" text-anchor="end" class="muted mono" font-size="13">51.0%</text>
 <rect x="848" y="180" width="304" height="4" rx="2" fill="#262a35"/>
